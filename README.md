@@ -18,8 +18,6 @@ This is a scalable API built with Node.js, Express, and TypeScript that resizes 
 
 ### Installation
 
-1. **Unzip** the project folder to a location on your computer.
-2. Open your terminal and navigate to the project root folder.
-3. Install dependencies:
+1. Clone the repository:
    ```bash
-   npm install`
+   git clone [https://github.com/YOUR_USERNAME/image-processing-api.git](https://github.com/YOUR_USERNAME/image-processing-api.git)
