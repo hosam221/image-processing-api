@@ -1,0 +1,17 @@
+# Dependencies
+node_modules
+
+# Compiled code
+dist
+
+# System files (Mac)
+.DS_Store
+
+# Logs
+npm-debug.log
+
+# Environment variables
+.env
+
+# Generated images (Cache)
+images/thumb/*
