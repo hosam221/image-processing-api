@@ -11,6 +11,26 @@ This is a scalable API built with Node.js, Express, and TypeScript that resizes 
 - **Testing:** Comprehensive Unit and Endpoint tests using Jasmine and SuperTest.
 
 ## Getting Started
+## API Reference
+
+### Endpoint: Resize Image
+
+**URL Path:** `/api/images`
+
+**HTTP Method:** `GET`
+
+**Query Parameters:**
+
+| Parameter  | Type     | Required | Description                                      |
+| :--------- | :------- | :------- | :----------------------------------------------- |
+| `filename` | `string` | Yes      | The name of the image file (exclude extension).  |
+| `width`    | `number` | Yes      | The target width of the image in pixels.         |
+| `height`   | `number` | Yes      | The target height of the image in pixels.        |
+
+### ❌ Example URL (Copy and Paste)
+
+To resize the image `encenadaport.jpg` to 200x200 pixels, start your server and visit:
+http://localhost:3000/api/images?filename=encenadaport&width=200&height=200
 
 ### Prerequisites
 - Node.js installed on your machine.
