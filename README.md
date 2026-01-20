@@ -19,13 +19,10 @@ This is a scalable API built with Node.js, Express, and TypeScript that resizes 
 
 **HTTP Method:** `GET`
 
-**Query Parameters:**
-
-| Parameter  | Type     | Required | Description                                      |
-| :--------- | :------- | :------- | :----------------------------------------------- |
-| `filename` | `string` | Yes      | The name of the image file (exclude extension).  |
-| `width`    | `number` | Yes      | The target width of the image in pixels.         |
-| `height`   | `number` | Yes      | The target height of the image in pixels.        |
+### Parameters
+- **filename** (Required): The name of the image file (without the extension).
+- **width** (Required): The target width (number).
+- **height** (Required): The target height (number).      |
 
 ### ❌ Example URL (Copy and Paste)
 
